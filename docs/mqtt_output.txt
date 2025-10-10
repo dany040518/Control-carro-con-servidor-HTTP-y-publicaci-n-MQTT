@@ -1,0 +1,5 @@
+﻿{"ip_cliente":"192.168.1.79","direction":"adelante","speed":600,"duration":2000}
+{"ip_cliente":"192.168.1.79","direction":"atras","speed":600,"duration":2000}
+{"ip_cliente":"192.168.1.79","direction":"izquierda","speed":600,"duration":2000}
+{"ip_cliente":"192.168.1.79","direction":"derecha","speed":600,"duration":2000}
+
