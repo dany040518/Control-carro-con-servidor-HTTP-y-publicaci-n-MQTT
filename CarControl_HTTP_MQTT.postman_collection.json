@@ -1,0 +1,174 @@
+{
+	"info": {
+		"_postman_id": "595a8589-a94f-4394-8962-fbee2ae331db",
+		"name": "CarControl_HTTP_MQTT",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "30636315"
+	},
+	"item": [
+		{
+			"name": "GET status",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://{{ESP32_IP}}/status",
+					"protocol": "http",
+					"host": [
+						"{{ESP32_IP}}"
+					],
+					"path": [
+						"status"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GET scan",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://{{ESP32_IP}}/scan",
+					"protocol": "http",
+					"host": [
+						"{{ESP32_IP}}"
+					],
+					"path": [
+						"scan"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST adelante",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"direction\": \"adelante\",\r\n  \"speed\": 600,\r\n  \"duration\": 2000\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://{{ESP32_IP}}/move",
+					"protocol": "http",
+					"host": [
+						"{{ESP32_IP}}"
+					],
+					"path": [
+						"move"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST atras",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"direction\": \"atras\",\r\n  \"speed\": 600,\r\n  \"duration\": 2000\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://{{ESP32_IP}}/move",
+					"protocol": "http",
+					"host": [
+						"{{ESP32_IP}}"
+					],
+					"path": [
+						"move"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST izquierda",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"direction\": \"izquierda\",\r\n  \"speed\": 600,\r\n  \"duration\": 2000\r\n}"
+				},
+				"url": {
+					"raw": "http://{{ESP32_IP}}/move",
+					"protocol": "http",
+					"host": [
+						"{{ESP32_IP}}"
+					],
+					"path": [
+						"move"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST derecha",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"direction\": \"derecha\",\r\n  \"speed\": 600,\r\n  \"duration\": 2000\r\n}"
+				},
+				"url": {
+					"raw": "http://{{ESP32_IP}}/move",
+					"protocol": "http",
+					"host": [
+						"{{ESP32_IP}}"
+					],
+					"path": [
+						"move"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
